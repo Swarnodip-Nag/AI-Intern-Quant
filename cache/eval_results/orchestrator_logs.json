@@ -1,0 +1,342 @@
+[
+  {
+    "timestamp": "2026-05-13T02:41:29.223616",
+    "reason_code": "LOW_CONVICTION",
+    "trigger_values": {
+      "conviction": 0.07,
+      "threshold": 0.4,
+      "original_direction": "NEUTRAL"
+    },
+    "raw_pod_output": "{\"direction\": \"NEUTRAL\", \"conviction\": 0.07, \"horizon\": \"next_session\", \"signal_id\": \"3fd758ee-05fa-4705-b54e-dbeeb278600d\", \"generated_at\": \"2026-05-13T02:41:29.223616+05:30\"}",
+    "final_signal": {
+      "direction": "NEUTRAL",
+      "conviction": 0.07,
+      "horizon": "next_session",
+      "signal_id": "3fd758ee-05fa-4705-b54e-dbeeb278600d",
+      "generated_at": "2026-05-13T02:41:29.223616+05:30"
+    }
+  },
+  {
+    "timestamp": "2026-05-13T02:41:29.223616",
+    "reason_code": "SIGNAL_PASSED",
+    "trigger_values": {
+      "adx_14": 28.1,
+      "conviction": 0.5,
+      "direction": "CE"
+    },
+    "raw_pod_output": "{\"direction\": \"CE\", \"conviction\": 0.5, \"horizon\": \"next_session\", \"signal_id\": \"320918bb-9727-4077-b570-5a29df3eb236\", \"generated_at\": \"2026-05-13T02:41:29.223616+05:30\"}",
+    "final_signal": {
+      "direction": "CE",
+      "conviction": 0.5,
+      "horizon": "next_session",
+      "signal_id": "320918bb-9727-4077-b570-5a29df3eb236",
+      "generated_at": "2026-05-13T02:41:29.223616+05:30"
+    }
+  },
+  {
+    "timestamp": "2026-05-13T02:41:29.223616",
+    "reason_code": "LOW_CONVICTION",
+    "trigger_values": {
+      "conviction": 0.16,
+      "threshold": 0.4,
+      "original_direction": "CE"
+    },
+    "raw_pod_output": "{\"direction\": \"CE\", \"conviction\": 0.16, \"horizon\": \"next_session\", \"signal_id\": \"f0762765-fd6b-4a0e-abd1-a7b5d3037c4e\", \"generated_at\": \"2026-05-13T02:41:29.223616+05:30\"}",
+    "final_signal": {
+      "direction": "NEUTRAL",
+      "conviction": 0.16,
+      "horizon": "next_session",
+      "signal_id": "f0762765-fd6b-4a0e-abd1-a7b5d3037c4e",
+      "generated_at": "2026-05-13T02:41:29.223616+05:30"
+    }
+  },
+  {
+    "timestamp": "2026-05-13T02:41:29.223616",
+    "reason_code": "LOW_CONVICTION",
+    "trigger_values": {
+      "conviction": 0.22,
+      "threshold": 0.4,
+      "original_direction": "PE"
+    },
+    "raw_pod_output": "{\"direction\": \"PE\", \"conviction\": 0.22, \"horizon\": \"next_session\", \"signal_id\": \"5f34444e-4dfe-4bfa-af85-98ead3b021f3\", \"generated_at\": \"2026-05-13T02:41:29.223616+05:30\"}",
+    "final_signal": {
+      "direction": "NEUTRAL",
+      "conviction": 0.22,
+      "horizon": "next_session",
+      "signal_id": "5f34444e-4dfe-4bfa-af85-98ead3b021f3",
+      "generated_at": "2026-05-13T02:41:29.223616+05:30"
+    }
+  },
+  {
+    "timestamp": "2026-05-13T02:41:29.223616",
+    "reason_code": "SIGNAL_PASSED",
+    "trigger_values": {
+      "adx_14": 28.1,
+      "conviction": 0.5,
+      "direction": "PE"
+    },
+    "raw_pod_output": "{\"direction\": \"PE\", \"conviction\": 0.5, \"horizon\": \"next_session\", \"signal_id\": \"efc30aba-44e2-4d01-9adc-37664f01a5ce\", \"generated_at\": \"2026-05-13T02:41:29.223616+05:30\"}",
+    "final_signal": {
+      "direction": "PE",
+      "conviction": 0.5,
+      "horizon": "next_session",
+      "signal_id": "efc30aba-44e2-4d01-9adc-37664f01a5ce",
+      "generated_at": "2026-05-13T02:41:29.223616+05:30"
+    }
+  },
+  {
+    "timestamp": "2026-05-13T02:41:29.223616",
+    "reason_code": "SIGNAL_PASSED",
+    "trigger_values": {
+      "adx_14": 28.1,
+      "conviction": 0.63,
+      "direction": "PE"
+    },
+    "raw_pod_output": "{\"direction\": \"PE\", \"conviction\": 0.63, \"horizon\": \"next_session\", \"signal_id\": \"e9ceaa4a-454c-4beb-b72e-c0ad0ce483e4\", \"generated_at\": \"2026-05-13T02:41:29.227176+05:30\"}",
+    "final_signal": {
+      "direction": "PE",
+      "conviction": 0.63,
+      "horizon": "next_session",
+      "signal_id": "e9ceaa4a-454c-4beb-b72e-c0ad0ce483e4",
+      "generated_at": "2026-05-13T02:41:29.227176+05:30"
+    }
+  },
+  {
+    "timestamp": "2026-05-13T02:41:29.227817",
+    "reason_code": "SIGNAL_PASSED",
+    "trigger_values": {
+      "adx_14": 28.1,
+      "conviction": 0.47,
+      "direction": "CE"
+    },
+    "raw_pod_output": "{\"direction\": \"CE\", \"conviction\": 0.47, \"horizon\": \"next_session\", \"signal_id\": \"60ff2206-6880-4fc7-a043-2e7bcac9f668\", \"generated_at\": \"2026-05-13T02:41:29.227817+05:30\"}",
+    "final_signal": {
+      "direction": "CE",
+      "conviction": 0.47,
+      "horizon": "next_session",
+      "signal_id": "60ff2206-6880-4fc7-a043-2e7bcac9f668",
+      "generated_at": "2026-05-13T02:41:29.227817+05:30"
+    }
+  },
+  {
+    "timestamp": "2026-05-13T02:41:29.227817",
+    "reason_code": "SIGNAL_PASSED",
+    "trigger_values": {
+      "adx_14": 28.1,
+      "conviction": 0.83,
+      "direction": "CE"
+    },
+    "raw_pod_output": "{\"direction\": \"CE\", \"conviction\": 0.83, \"horizon\": \"next_session\", \"signal_id\": \"fb6dea60-fcab-4bb0-a4a0-1d8456255a39\", \"generated_at\": \"2026-05-13T02:41:29.227817+05:30\"}",
+    "final_signal": {
+      "direction": "CE",
+      "conviction": 0.83,
+      "horizon": "next_session",
+      "signal_id": "fb6dea60-fcab-4bb0-a4a0-1d8456255a39",
+      "generated_at": "2026-05-13T02:41:29.227817+05:30"
+    }
+  },
+  {
+    "timestamp": "2026-05-13T02:41:29.227817",
+    "reason_code": "SIGNAL_PASSED",
+    "trigger_values": {
+      "adx_14": 28.1,
+      "conviction": 0.64,
+      "direction": "CE"
+    },
+    "raw_pod_output": "{\"direction\": \"CE\", \"conviction\": 0.64, \"horizon\": \"next_session\", \"signal_id\": \"74ef1ac1-b22c-4bc5-9d1b-931b03492a4f\", \"generated_at\": \"2026-05-13T02:41:29.227817+05:30\"}",
+    "final_signal": {
+      "direction": "CE",
+      "conviction": 0.64,
+      "horizon": "next_session",
+      "signal_id": "74ef1ac1-b22c-4bc5-9d1b-931b03492a4f",
+      "generated_at": "2026-05-13T02:41:29.227817+05:30"
+    }
+  },
+  {
+    "timestamp": "2026-05-13T02:41:29.229421",
+    "reason_code": "SIGNAL_PASSED",
+    "trigger_values": {
+      "adx_14": 28.1,
+      "conviction": 0.47,
+      "direction": "CE"
+    },
+    "raw_pod_output": "{\"direction\": \"CE\", \"conviction\": 0.47, \"horizon\": \"next_session\", \"signal_id\": \"a5e487f8-d487-4148-88ea-ec47c8781031\", \"generated_at\": \"2026-05-13T02:41:29.229421+05:30\"}",
+    "final_signal": {
+      "direction": "CE",
+      "conviction": 0.47,
+      "horizon": "next_session",
+      "signal_id": "a5e487f8-d487-4148-88ea-ec47c8781031",
+      "generated_at": "2026-05-13T02:41:29.229421+05:30"
+    }
+  },
+  {
+    "timestamp": "2026-05-13T02:41:29.230012",
+    "reason_code": "SIGNAL_PASSED",
+    "trigger_values": {
+      "adx_14": 28.1,
+      "conviction": 0.41,
+      "direction": "PE"
+    },
+    "raw_pod_output": "{\"direction\": \"PE\", \"conviction\": 0.41, \"horizon\": \"next_session\", \"signal_id\": \"37c35958-f81f-4a4f-834d-78201a341f92\", \"generated_at\": \"2026-05-13T02:41:29.230012+05:30\"}",
+    "final_signal": {
+      "direction": "PE",
+      "conviction": 0.41,
+      "horizon": "next_session",
+      "signal_id": "37c35958-f81f-4a4f-834d-78201a341f92",
+      "generated_at": "2026-05-13T02:41:29.230012+05:30"
+    }
+  },
+  {
+    "timestamp": "2026-05-13T02:41:29.230012",
+    "reason_code": "SIGNAL_PASSED",
+    "trigger_values": {
+      "adx_14": 28.1,
+      "conviction": 0.63,
+      "direction": "PE"
+    },
+    "raw_pod_output": "{\"direction\": \"PE\", \"conviction\": 0.63, \"horizon\": \"next_session\", \"signal_id\": \"34348925-1f0a-403e-ba85-9de7a0c73b4a\", \"generated_at\": \"2026-05-13T02:41:29.230012+05:30\"}",
+    "final_signal": {
+      "direction": "PE",
+      "conviction": 0.63,
+      "horizon": "next_session",
+      "signal_id": "34348925-1f0a-403e-ba85-9de7a0c73b4a",
+      "generated_at": "2026-05-13T02:41:29.230012+05:30"
+    }
+  },
+  {
+    "timestamp": "2026-05-13T02:41:29.230012",
+    "reason_code": "LOW_CONVICTION",
+    "trigger_values": {
+      "conviction": 0.3,
+      "threshold": 0.4,
+      "original_direction": "CE"
+    },
+    "raw_pod_output": "{\"direction\": \"CE\", \"conviction\": 0.3, \"horizon\": \"next_session\", \"signal_id\": \"57e74140-6569-4dcf-9cdf-ac53f37f5268\", \"generated_at\": \"2026-05-13T02:41:29.230012+05:30\"}",
+    "final_signal": {
+      "direction": "NEUTRAL",
+      "conviction": 0.3,
+      "horizon": "next_session",
+      "signal_id": "57e74140-6569-4dcf-9cdf-ac53f37f5268",
+      "generated_at": "2026-05-13T02:41:29.230012+05:30"
+    }
+  },
+  {
+    "timestamp": "2026-05-13T02:41:29.230012",
+    "reason_code": "SIGNAL_PASSED",
+    "trigger_values": {
+      "adx_14": 24.72,
+      "conviction": 0.76,
+      "direction": "PE"
+    },
+    "raw_pod_output": "{\"direction\": \"PE\", \"conviction\": 0.76, \"horizon\": \"intraday\", \"signal_id\": \"b1d2f093-9952-4d4e-9b87-333d2cfcdad3\", \"generated_at\": \"2026-05-13T02:41:29.230012+05:30\"}",
+    "final_signal": {
+      "direction": "PE",
+      "conviction": 0.76,
+      "horizon": "intraday",
+      "signal_id": "b1d2f093-9952-4d4e-9b87-333d2cfcdad3",
+      "generated_at": "2026-05-13T02:41:29.230012+05:30"
+    }
+  },
+  {
+    "timestamp": "2026-05-13T02:41:29.230012",
+    "reason_code": "LOW_CONVICTION",
+    "trigger_values": {
+      "conviction": 0.23,
+      "threshold": 0.4,
+      "original_direction": "PE"
+    },
+    "raw_pod_output": "{\"direction\": \"PE\", \"conviction\": 0.23, \"horizon\": \"intraday\", \"signal_id\": \"2b4e2f5f-5a00-464a-9311-407b22470101\", \"generated_at\": \"2026-05-13T02:41:29.230012+05:30\"}",
+    "final_signal": {
+      "direction": "NEUTRAL",
+      "conviction": 0.23,
+      "horizon": "intraday",
+      "signal_id": "2b4e2f5f-5a00-464a-9311-407b22470101",
+      "generated_at": "2026-05-13T02:41:29.230012+05:30"
+    }
+  },
+  {
+    "timestamp": "2026-05-13T02:41:29.230012",
+    "reason_code": "SIGNAL_PASSED",
+    "trigger_values": {
+      "adx_14": 24.72,
+      "conviction": 0.46,
+      "direction": "CE"
+    },
+    "raw_pod_output": "{\"direction\": \"CE\", \"conviction\": 0.46, \"horizon\": \"intraday\", \"signal_id\": \"67fb7f00-84b9-48ae-915b-aa586b62e7cb\", \"generated_at\": \"2026-05-13T02:41:29.230012+05:30\"}",
+    "final_signal": {
+      "direction": "CE",
+      "conviction": 0.46,
+      "horizon": "intraday",
+      "signal_id": "67fb7f00-84b9-48ae-915b-aa586b62e7cb",
+      "generated_at": "2026-05-13T02:41:29.230012+05:30"
+    }
+  },
+  {
+    "timestamp": "2026-05-13T02:41:29.233046",
+    "reason_code": "LOW_CONVICTION",
+    "trigger_values": {
+      "conviction": 0.27,
+      "threshold": 0.4,
+      "original_direction": "PE"
+    },
+    "raw_pod_output": "{\"direction\": \"PE\", \"conviction\": 0.27, \"horizon\": \"intraday\", \"signal_id\": \"6ac42747-3831-40f1-8703-4744761e859e\", \"generated_at\": \"2026-05-13T02:41:29.233046+05:30\"}",
+    "final_signal": {
+      "direction": "NEUTRAL",
+      "conviction": 0.27,
+      "horizon": "intraday",
+      "signal_id": "6ac42747-3831-40f1-8703-4744761e859e",
+      "generated_at": "2026-05-13T02:41:29.233046+05:30"
+    }
+  },
+  {
+    "timestamp": "2026-05-13T02:41:29.233046",
+    "reason_code": "LOW_CONVICTION",
+    "trigger_values": {
+      "conviction": 0.35,
+      "threshold": 0.4,
+      "original_direction": "PE"
+    },
+    "raw_pod_output": "{\"direction\": \"PE\", \"conviction\": 0.35, \"horizon\": \"intraday\", \"signal_id\": \"1065d3cb-eb36-4b58-a43d-797322800457\", \"generated_at\": \"2026-05-13T02:41:29.233046+05:30\"}",
+    "final_signal": {
+      "direction": "NEUTRAL",
+      "conviction": 0.35,
+      "horizon": "intraday",
+      "signal_id": "1065d3cb-eb36-4b58-a43d-797322800457",
+      "generated_at": "2026-05-13T02:41:29.233046+05:30"
+    }
+  },
+  {
+    "timestamp": "2026-05-13T02:41:29.233046",
+    "reason_code": "SIGNAL_PASSED",
+    "trigger_values": {
+      "adx_14": 24.72,
+      "conviction": 0.43,
+      "direction": "CE"
+    },
+    "raw_pod_output": "{\"direction\": \"CE\", \"conviction\": 0.43, \"horizon\": \"intraday\", \"signal_id\": \"40c9cb29-d457-4061-8cce-562388b659b0\", \"generated_at\": \"2026-05-13T02:41:29.233046+05:30\"}",
+    "final_signal": {
+      "direction": "CE",
+      "conviction": 0.43,
+      "horizon": "intraday",
+      "signal_id": "40c9cb29-d457-4061-8cce-562388b659b0",
+      "generated_at": "2026-05-13T02:41:29.233046+05:30"
+    }
+  },
+  {
+    "timestamp": "2026-05-13T02:41:29.233046",
+    "reason_code": "LOW_CONVICTION",
+    "trigger_values": {
+      "conviction": 0.05,
+      "threshold": 0.4,
+      "original_direction": "NEUTRAL"
+    },
+    "raw_pod_output": "{\"direction\": \"NEUTRAL\", \"conviction\": 0.05, \"horizon\": \"intraday\", \"signal_id\": \"06643df5-9b75-42d9-a3ca-3f859ccb9c40\", \"generated_at\": \"2026-05-13T02:41:29.233046+05:30\"}",
+    "final_signal": {
+      "direction": "NEUTRAL",
+      "conviction": 0.05,
+      "horizon": "intraday",
+      "signal_id": "06643df5-9b75-42d9-a3ca-3f859ccb9c40",
+      "generated_at": "2026-05-13T02:41:29.233046+05:30"
+    }
+  }
+]

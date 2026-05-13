@@ -1,0 +1,25 @@
+{
+  "no_rag": {
+    "accuracy": 0.3384615384615385,
+    "accuracy_ci": [
+      0.2923076923076923,
+      0.3872435897435897
+    ],
+    "mean_conviction": 0.24728205128205127
+  },
+  "with_rag": {
+    "accuracy": 0.3384615384615385,
+    "accuracy_ci": [
+      0.2923076923076923,
+      0.3872435897435897
+    ],
+    "mean_conviction": 0.24728205128205127
+  },
+  "conviction_change": {
+    "mean_diff": 0.0,
+    "std_diff": 0.0,
+    "pct_increased": 0.0,
+    "pct_decreased": 0.0
+  },
+  "n_samples": 390
+}

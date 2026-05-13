@@ -1,0 +1,342 @@
+{
+  "findings": [
+    {
+      "row": 47,
+      "field": "conviction",
+      "issue": "string type: '0.8 (high)'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.8"
+    },
+    {
+      "row": 48,
+      "field": "conviction",
+      "issue": "string type: 'high'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.75"
+    },
+    {
+      "row": 49,
+      "field": "conviction",
+      "issue": "string type: 'moderate'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.5"
+    },
+    {
+      "row": 50,
+      "field": "conviction",
+      "issue": "string type: 'low'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.25"
+    },
+    {
+      "row": 51,
+      "field": "conviction",
+      "issue": "string type: 'high confidence'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.75"
+    },
+    {
+      "row": 52,
+      "field": "conviction",
+      "issue": "string type: 'moderate confidence'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.5"
+    },
+    {
+      "row": 53,
+      "field": "conviction",
+      "issue": "string type: 'strong'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.8"
+    },
+    {
+      "row": 54,
+      "field": "conviction",
+      "issue": "string type: 'weak'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.2"
+    },
+    {
+      "row": 55,
+      "field": "conviction",
+      "issue": "string type: '0.8 (high)'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.8"
+    },
+    {
+      "row": 56,
+      "field": "conviction",
+      "issue": "string type: 'high'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.75"
+    },
+    {
+      "row": 57,
+      "field": "conviction",
+      "issue": "string type: 'moderate'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.5"
+    },
+    {
+      "row": 58,
+      "field": "conviction",
+      "issue": "string type: 'low'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.25"
+    },
+    {
+      "row": 59,
+      "field": "conviction",
+      "issue": "string type: 'high confidence'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.75"
+    },
+    {
+      "row": 60,
+      "field": "conviction",
+      "issue": "string type: 'moderate confidence'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.5"
+    },
+    {
+      "row": 61,
+      "field": "conviction",
+      "issue": "string type: 'strong'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.8"
+    },
+    {
+      "row": 62,
+      "field": "conviction",
+      "issue": "string type: 'weak'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.2"
+    },
+    {
+      "row": 63,
+      "field": "conviction",
+      "issue": "string type: '0.8 (high)'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.8"
+    },
+    {
+      "row": 64,
+      "field": "conviction",
+      "issue": "string type: 'high'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.75"
+    },
+    {
+      "row": 65,
+      "field": "conviction",
+      "issue": "string type: 'moderate'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.5"
+    },
+    {
+      "row": 66,
+      "field": "conviction",
+      "issue": "string type: 'low'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.25"
+    },
+    {
+      "row": 67,
+      "field": "conviction",
+      "issue": "string type: 'high confidence'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.75"
+    },
+    {
+      "row": 68,
+      "field": "conviction",
+      "issue": "string type: 'moderate confidence'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.5"
+    },
+    {
+      "row": 69,
+      "field": "conviction",
+      "issue": "string type: 'strong'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.8"
+    },
+    {
+      "row": 70,
+      "field": "conviction",
+      "issue": "string type: 'weak'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.2"
+    },
+    {
+      "row": 71,
+      "field": "conviction",
+      "issue": "string type: '0.8 (high)'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.8"
+    },
+    {
+      "row": 72,
+      "field": "conviction",
+      "issue": "string type: 'high'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.75"
+    },
+    {
+      "row": 73,
+      "field": "conviction",
+      "issue": "string type: 'moderate'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.5"
+    },
+    {
+      "row": 74,
+      "field": "conviction",
+      "issue": "string type: 'low'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.25"
+    },
+    {
+      "row": 75,
+      "field": "conviction",
+      "issue": "string type: 'high confidence'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.75"
+    },
+    {
+      "row": 76,
+      "field": "conviction",
+      "issue": "string type: 'moderate confidence'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.5"
+    },
+    {
+      "row": 77,
+      "field": "conviction",
+      "issue": "string type: 'strong'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.8"
+    },
+    {
+      "row": 78,
+      "field": "conviction",
+      "issue": "string type: 'weak'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.2"
+    },
+    {
+      "row": 79,
+      "field": "conviction",
+      "issue": "string type: '0.8 (high)'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.8"
+    },
+    {
+      "row": 80,
+      "field": "conviction",
+      "issue": "string type: 'high'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.75"
+    },
+    {
+      "row": 81,
+      "field": "conviction",
+      "issue": "string type: 'moderate'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.5"
+    },
+    {
+      "row": 82,
+      "field": "conviction",
+      "issue": "string type: 'low'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.25"
+    },
+    {
+      "row": 83,
+      "field": "conviction",
+      "issue": "string type: 'high confidence'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.75"
+    },
+    {
+      "row": 84,
+      "field": "conviction",
+      "issue": "string type: 'moderate confidence'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.5"
+    },
+    {
+      "row": 85,
+      "field": "conviction",
+      "issue": "string type: 'strong'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.8"
+    },
+    {
+      "row": 86,
+      "field": "conviction",
+      "issue": "string type: 'weak'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.2"
+    },
+    {
+      "row": 87,
+      "field": "conviction",
+      "issue": "string type: '0.8 (high)'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.8"
+    },
+    {
+      "row": 88,
+      "field": "conviction",
+      "issue": "string type: 'high'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.75"
+    },
+    {
+      "row": 89,
+      "field": "conviction",
+      "issue": "string type: 'moderate'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.5"
+    },
+    {
+      "row": 90,
+      "field": "conviction",
+      "issue": "string type: 'low'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.25"
+    },
+    {
+      "row": 91,
+      "field": "conviction",
+      "issue": "string type: 'high confidence'",
+      "severity": "critical",
+      "detail": "Expected float, got string. Mapped value: 0.75"
+    }
+  ],
+  "summary": {
+    "total_samples": 300,
+    "corrupted_conviction_rows": 45,
+    "corrupted_row_range": "47-91",
+    "direction_distribution": {
+      "PE": 79,
+      "NEUTRAL": 129,
+      "CE": 92
+    },
+    "horizon_distribution": {
+      "intraday": 170,
+      "next_session": 130
+    },
+    "moneyness_distribution": {
+      "ATM": 190,
+      "2pct_OTM": 39,
+      "1pct_OTM": 71
+    },
+    "label_mismatches": 0,
+    "eval_window_leaks": 0,
+    "total_findings": 45,
+    "critical_findings": 45
+  }
+}

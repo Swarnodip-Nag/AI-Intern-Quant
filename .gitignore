@@ -1,0 +1,76 @@
+# ──────────────────────────────────────────────────
+# Python
+# ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ──────────────────────────────────────────────────
+# Virtual environments
+# ──────────────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ──────────────────────────────────────────────────
+# IDE / Editor
+# ──────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ──────────────────────────────────────────────────
+# Jupyter / IPython
+# ──────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ──────────────────────────────────────────────────
+# Pytest
+# ──────────────────────────────────────────────────
+.pytest_cache/
+
+# ──────────────────────────────────────────────────
+# Model weights & large binaries (NOT adapter weights)
+# ──────────────────────────────────────────────────
+cache/models/*.bin
+cache/models/*.safetensors
+cache/models/*.pt
+cache/models/*.ckpt
+*.gguf
+
+# ──────────────────────────────────────────────────
+# Brief / assignment files (provided to us, not our code)
+# ──────────────────────────────────────────────────
+AI_SLM_Intern_Brief_Final.pdf
+brief_full.txt
+
+# ──────────────────────────────────────────────────
+# Notebooks — exclude template/scratch notebooks
+# (keep only notebooks/finetune_tinyllama.py)
+# ──────────────────────────────────────────────────
+notebooks/new_notebook/
+notebooks/finetune_tinyllama.ipynb
+notebooks/finetune_tinyllama_colab.ipynb
+
+# ──────────────────────────────────────────────────
+# Scratch / temp / dev files
+# ──────────────────────────────────────────────────
+scratch_audit.py
+cache/inspect_data.py
+cache/test_retrieve.py
+memory.md
+run_pipeline.ps1
+
+# ──────────────────────────────────────────────────
+# OS files
+# ──────────────────────────────────────────────────
+Thumbs.db
+Desktop.ini

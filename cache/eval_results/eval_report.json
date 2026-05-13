@@ -1,0 +1,195 @@
+{
+  "overall": {
+    "accuracy": {
+      "name": "directional_accuracy",
+      "value": 0.3384615384615385,
+      "ci_lower": 0.2923076923076923,
+      "ci_upper": 0.3872435897435897,
+      "threshold": 0.4,
+      "passed": false
+    },
+    "schema_rate": {
+      "name": "schema_pass_rate",
+      "value": 1.0,
+      "ci_lower": 1.0,
+      "ci_upper": 1.0,
+      "threshold": 0.95,
+      "passed": true
+    },
+    "parse_failure_rate": {
+      "name": "parse_failure_rate",
+      "value": 0.0,
+      "ci_lower": 0.0,
+      "ci_upper": 0.0,
+      "threshold": 0.05,
+      "passed": true
+    },
+    "suppression_rate": {
+      "name": "suppression_rate",
+      "value": 0.2,
+      "ci_lower": 0.15897435897435896,
+      "ci_upper": 0.24358974358974358,
+      "threshold": null,
+      "passed": true
+    },
+    "downgrade_rate": {
+      "name": "downgrade_rate",
+      "value": 0.558974358974359,
+      "ci_lower": 0.5102564102564102,
+      "ci_upper": 0.6102564102564103,
+      "threshold": null,
+      "passed": true
+    },
+    "conviction_calibration": {
+      "name": "conviction_calibration_error",
+      "value": 0.3124336265884653,
+      "ci_lower": 0.0,
+      "ci_upper": 0.0,
+      "threshold": 0.2,
+      "passed": false
+    }
+  },
+  "conviction_bins": {
+    "0.00-0.20": {
+      "n": 186,
+      "mean_conviction": 0.06290322580645161,
+      "actual_accuracy": 0.3763440860215054,
+      "calibration_error": 0.3134408602150538
+    },
+    "0.20-0.40": {
+      "n": 110,
+      "mean_conviction": 0.29127272727272724,
+      "actual_accuracy": 0.35454545454545455,
+      "calibration_error": 0.06327272727272731
+    },
+    "0.40-0.60": {
+      "n": 66,
+      "mean_conviction": 0.48954545454545456,
+      "actual_accuracy": 0.22727272727272727,
+      "calibration_error": 0.2622727272727273
+    },
+    "0.60-0.80": {
+      "n": 22,
+      "mean_conviction": 0.7009090909090908,
+      "actual_accuracy": 0.2727272727272727,
+      "calibration_error": 0.4281818181818181
+    },
+    "0.80-1.00": {
+      "n": 6,
+      "mean_conviction": 0.8283333333333333,
+      "actual_accuracy": 0.3333333333333333,
+      "calibration_error": 0.49499999999999994
+    }
+  },
+  "windows": [
+    {
+      "window_id": 0,
+      "start_date": "2024-11-12",
+      "end_date": "2024-11-18",
+      "n_samples": 65,
+      "accuracy": {
+        "name": "directional_accuracy",
+        "value": 0.3230769230769231,
+        "ci_lower": 0.2153846153846154,
+        "ci_upper": 0.4461538461538462,
+        "threshold": 0.4,
+        "passed": false
+      },
+      "suppression_rate": 0.0,
+      "downgrade_rate": 0.4307692307692308,
+      "is_high_vix": false,
+      "mean_vix": 14.776000000000002
+    },
+    {
+      "window_id": 1,
+      "start_date": "2024-11-19",
+      "end_date": "2024-11-25",
+      "n_samples": 65,
+      "accuracy": {
+        "name": "directional_accuracy",
+        "value": 0.3230769230769231,
+        "ci_lower": 0.2153846153846154,
+        "ci_upper": 0.4307692307692308,
+        "threshold": 0.4,
+        "passed": false
+      },
+      "suppression_rate": 0.0,
+      "downgrade_rate": 0.6153846153846154,
+      "is_high_vix": false,
+      "mean_vix": 16.724000000000004
+    },
+    {
+      "window_id": 2,
+      "start_date": "2024-11-26",
+      "end_date": "2024-12-02",
+      "n_samples": 65,
+      "accuracy": {
+        "name": "directional_accuracy",
+        "value": 0.2,
+        "ci_lower": 0.1076923076923077,
+        "ci_upper": 0.3230769230769231,
+        "threshold": 0.4,
+        "passed": false
+      },
+      "suppression_rate": 0.8,
+      "downgrade_rate": 0.16923076923076924,
+      "is_high_vix": true,
+      "mean_vix": 27.716
+    },
+    {
+      "window_id": 3,
+      "start_date": "2024-12-03",
+      "end_date": "2024-12-09",
+      "n_samples": 65,
+      "accuracy": {
+        "name": "directional_accuracy",
+        "value": 0.36923076923076925,
+        "ci_lower": 0.24615384615384617,
+        "ci_upper": 0.47692307692307695,
+        "threshold": 0.4,
+        "passed": false
+      },
+      "suppression_rate": 0.4,
+      "downgrade_rate": 0.47692307692307695,
+      "is_high_vix": true,
+      "mean_vix": 23.474000000000004
+    },
+    {
+      "window_id": 4,
+      "start_date": "2024-12-10",
+      "end_date": "2024-12-16",
+      "n_samples": 65,
+      "accuracy": {
+        "name": "directional_accuracy",
+        "value": 0.4153846153846154,
+        "ci_lower": 0.2923076923076923,
+        "ci_upper": 0.5384615384615384,
+        "threshold": 0.4,
+        "passed": true
+      },
+      "suppression_rate": 0.0,
+      "downgrade_rate": 0.8307692307692308,
+      "is_high_vix": true,
+      "mean_vix": 21.747999999999998
+    },
+    {
+      "window_id": 5,
+      "start_date": "2024-12-17",
+      "end_date": "2024-12-23",
+      "n_samples": 65,
+      "accuracy": {
+        "name": "directional_accuracy",
+        "value": 0.4,
+        "ci_lower": 0.2923076923076923,
+        "ci_upper": 0.5230769230769231,
+        "threshold": 0.4,
+        "passed": true
+      },
+      "suppression_rate": 0.0,
+      "downgrade_rate": 0.8307692307692308,
+      "is_high_vix": true,
+      "mean_vix": 21.01
+    }
+  ],
+  "all_passed": false
+}

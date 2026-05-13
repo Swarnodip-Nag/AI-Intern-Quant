@@ -1,0 +1,11 @@
+{
+  "total": 390,
+  "passed": 94,
+  "suppressed_adx": 78,
+  "parse_failures": 0,
+  "downgraded": 218,
+  "pass_rate": 0.24102564102564103,
+  "suppression_rate": 0.2,
+  "parse_failure_rate": 0.0,
+  "downgrade_rate": 0.558974358974359
+}
