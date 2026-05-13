@@ -137,7 +137,7 @@ These were fixed using a deterministic mapping before training.
 
 ## LoRA Adapter Weights
 
-**HuggingFace Hub**: `Swarno-Coder/nifty-signal-pod-lora`
+**HuggingFace Hub**: `Swarno-Coder/nifty-signal-pod-lora` or `https://drive.google.com/drive/folders/1uS7R4a2ZeDyG4JBs_tHY7FgGd3EPb11U?usp=sharing`
 
 After Kaggle training:
 - The adapter is auto-uploaded to HF Hub if `HF_TOKEN` is set
