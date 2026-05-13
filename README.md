@@ -119,7 +119,7 @@ These were fixed using a deterministic mapping before training.
 
 ## Kaggle Notebook
 
-**URL**: `<PASTE YOUR KAGGLE NOTEBOOK URL HERE AFTER RUNNING>`
+**URL**: `https://www.kaggle.com/code/swarnodipnag/ai-intern-quant`
 
 ### Kaggle Setup Instructions
 1. Create a Kaggle dataset named `nifty-signal-data`
@@ -137,7 +137,7 @@ These were fixed using a deterministic mapping before training.
 
 ## LoRA Adapter Weights
 
-**HuggingFace Hub**: `<PASTE YOUR HF REPO URL HERE AFTER TRAINING>`
+**HuggingFace Hub**: `Swarno-Coder/nifty-signal-pod-lora`
 
 After Kaggle training:
 - The adapter is auto-uploaded to HF Hub if `HF_TOKEN` is set
